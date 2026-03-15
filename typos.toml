@@ -1,0 +1,5 @@
+[default.extend-words]
+curso = "curso"
+
+[files]
+extend-exclude = ["htmlcov"]
